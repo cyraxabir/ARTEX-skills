@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # ARTEX VAPT Skills & Agent Prompt Pack
 
 This pack contains 8 custom skills and 6 agent prompt overlays for an authorized VAPT workflow.
@@ -31,6 +32,10 @@ This pack contains 8 custom skills and 6 agent prompt overlays for an authorized
 6. `vulnerability-evidence-audit`
 
 Use `kubernetes-security-audit` and `cloud-security-audit` when those environments are explicitly included in scope.
+=======
+# ARTEX-skills
+AI penetration test Agents &amp; Skills
+>>>>>>> b7e1924479dc85c1b3923848adeec0e9101cdbed
 =======
 # ARTEX-skills
 AI penetration test Agents &amp; Skills
